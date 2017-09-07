@@ -2,7 +2,7 @@ This page will document the features that will be implemented into the game and 
 
 ## General
 
-The game is a 2D web based drop in drop out multiplayer arena. Players move and shoot a projectile at each other and each successful hit kills a player and grants points. There can be up to 8, 16, 32, 64, or more players. This will be dependent on game balance and if the server can handle a certain amount of players.
+The game is a 2D web based drop in drop out multiplayer arena. This drop in drop out type of multiplayer allows players to freely join and leave an ongoing game. Players move and shoot a projectile at each other and each successful hit kills a player and grants points. Rooms can support up to 8, 16, 32, 64, or more players. This will be dependent on game balance and if the server can handle a certain amount of players.
 
 ### Attack System
 
