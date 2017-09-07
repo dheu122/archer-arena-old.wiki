@@ -31,7 +31,11 @@ In this section, this wiki will list out some dependencies that will need to be 
 
 **Node.js** is a javascript engine that gives access to NPM (Node package manager) commands. (NPM will be discussed later) We will need this to add/remove node packages to allow everyone to have the same versions of different packages. Node.js also allows us to open local servers for when we need to debug our project when we start implementing multiplayer.
 
-TODO: Add picture that display the sets to setup an environment and example of IDE examples.
+![Example Environment](https://i.imgur.com/kDC2uSa.png)
+
+The picture above is an example environment. You typically want to have access to a terminal while you have your IDE up, this way you can easily gain access to Git and NPM commands. The choice of IDE is entirely up to you, because we will be coding with Javascript, any IDE that you are comfortable with will work.
+
+To debug or test the application itself, you can run the main HTML file on any browser (probably Chrome), however this method will only work before we get multiplayer up. Once we can start implementing multiplayer, we will have to use the node command `node server.js` to run a local muliplayer server. 
 ***
 
 <a name="testjasmine"></a> 
