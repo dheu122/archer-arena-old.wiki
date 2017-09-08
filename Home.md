@@ -4,6 +4,7 @@
 2. [Wiki Overview](#wikioverview)
 3. [Setting up a local environment](#localenvironment)
 4. [Testing with Jasmine](#testjasmine)
+5. [Learning Resources](#learningresources)
 
 <a name="projectoverview"></a> 
 ## Project Overview
@@ -43,5 +44,24 @@ To debug or test the application itself, you can run the main HTML file on any b
 Eventually we will need to test our entire code base, however for now I will leave this section empty until we have a strong design foundation, then we can start implementing a testing framework.
 ***
 
+<a name="learningresources"></a>
+## Learning Resources
+Here are some Videos and Books that is recommended to look through to get a basic understanding of Javascript, HTML5 Canvas, and Server Architecture
 
+* [Official HTML5 Canvas API Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) - Reference to the API where they have examples you can learn from.
 
+* [Eloquent Javascript](http://eloquentjavascript.net/) - A **great** reading about general Javascript. 100% recommended to read through this even after this semester is over if you are interested in Javascript.
+
+* [Derek Banas's Javascript Tutorial](https://www.youtube.com/watch?v=fju9ii8YsGs) - An hour long video tutorial that teaches pretty much everything you need to know about Javascript. Would recommend you code along if you are going to watch this video as he goes through concepts pretty quick!
+
+* [Javascript User Input Tutorial](https://www.youtube.com/watch?v=e57ReoUn6kM) - A great video that teaches event listeners with Javascript that are useful when needing to see what a user has pressed or clicked.
+
+* [Chris Courses Canvas Playlist](https://www.youtube.com/watch?v=EO6OkltgudE&list=PLpPnRKq7eNW3We9VdCfx9fprhqXHwTPXL) - A six video series where he teaches how to draw on a canvas using the HTML5 Canvas API. These videos are very helpful to learning how to render sprites on a screen, animate, and has a collision detection section.
+
+* [Node.js Introduction Video Tutorial](https://www.youtube.com/watch?v=pU9Q6oiQNd0) - A great video that introduces Node.js to absolute beginners. Goes over basic modules, NPM, and web servers.
+
+* [Agar.io Client-Server Architecture](https://github.com/huytd/agar.io-clone/wiki/Game-Architecture) - A great reading about server-client architecture that will be used in our own project. Gives insight as to how a client communicates to a server.
+
+Add some resources that you've found here that you think may be a help to us!
+
+***
