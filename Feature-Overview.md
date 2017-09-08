@@ -6,7 +6,7 @@ The game is a 2D web based drop in drop out multiplayer arena. This drop in drop
 
 ### Attack System
 
-Players can aim with mouse movement and shoot with Left Mouse Button. Players can only shoot a projectile once. They can run to their shot to refill and shoot again. However other players can take other players' dropped arrows. Players die immediately from one shot.
+Players can aim with mouse movement and shoot with Left Mouse Button. Players can only shoot a projectile once. These projectiles accelerate, eventually dropping, and have a maximum range. They can run to their shot to refill and shoot again. However other players can take other players' dropped arrows. Players die immediately from one shot.
 
 ### Movement System
 
