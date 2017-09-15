@@ -62,6 +62,8 @@ Here are some Videos and Books that is recommended to look through to get a basi
 
 * [Agar.io Client-Server Architecture](https://github.com/huytd/agar.io-clone/wiki/Game-Architecture) - A great reading about server-client architecture that will be used in our own project. Gives insight as to how a client communicates to a server.
 
+* [Jared's Great Find that is way better than anything David ever found](http://codeincomplete.com/posts/javascript-game-foundations-sound/) - This is the guidebook to how to build a Javascript game. It covers all the basics.
+
 Add some resources that you've found here that you think may be a help to us!
 
 ***
