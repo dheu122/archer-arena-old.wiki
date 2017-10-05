@@ -16,3 +16,15 @@ Our game server will be hosted on a Heroku (?) server and players will be able t
 
 In summary, the scope of our project is rather limited in multiplayer, however the mechanics should be the key focus. Multiplayer features are limited, as we are not allowing players to create private rooms, join a room from a list, play with friends, etc. However player mechanics should consist of keyboard control, mouse controls, and perfect timing of the player to execute dodges, arrow shots, and the massive bounty they will have if they are in the lead on the leaderboard.
 
+### 1.3 Definitions
+This section will list some important terminologies that should help anyone understand what means what in certain contexts.
+
+|   Term  | Definition                                                                                                                                                      |
+|:---------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|   Client  | The "local user", a web-browser that connects to our server, the actual user that is playing is connecting to our game.                                                                                                                                                      |
+|   Server  | An abstraction that CLIENTS connect to, hosts our game where players can connect to. The "remote user", a website's backend, the actual game the players will join to.                                                                                                       |
+| Websocket | A protocol that allows for real-time communication between a client and server. (i.e Bob and Sam are separate clients, when Bob sends a message, it goes to the server then directly to Sam  and Sam gets that message in real-time without needing to  refresh his browser) |
+|    Node   | Reference to the Javascript engine, Node.js, that allows us to create a server. Allows for node and NPM commands.                                                                                                                                                            |
+|    NPM    | NPM is the Node Package Manager that allows us to have a  uniform way to get all the same dependencies. NPM contains many commands (i.e. npm install, npm init)                                                                                                              |
+|   Event   | An event is something that the web-browser is watching for  (i.e.mouse clicks, button presses)                                                                                                                                                                               |
+
