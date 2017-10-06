@@ -3,8 +3,9 @@
 1. [Project Overview](#projectoverview)
 2. [Wiki Overview](#wikioverview)
 3. [Setting up a local environment](#localenvironment)
-4. [Testing with Jasmine](#testjasmine)
-5. [Learning Resources](#learningresources)
+4. [Opening a local server using Node](#testnode)
+5. [Testing with Jasmine](#testjasmine)
+6. [Learning Resources](#learningresources)
 
 <a name="projectoverview"></a> 
 ## Project Overview
@@ -37,6 +38,23 @@ In this section, this wiki will list out some dependencies that will need to be 
 The picture above is an example environment. You typically want to have access to a terminal while you have your IDE up, this way you can easily gain access to Git and NPM commands. The choice of IDE is entirely up to you, because we will be coding with Javascript, any IDE that you are comfortable with will work.
 
 To debug or test the application itself, you can run the main HTML file on any browser (probably Chrome), however this method will only work before we get multiplayer up. Once we can start implementing multiplayer, we will have to use the node command `node server.js` to run a local muliplayer server. 
+***
+
+<a name="testnode"></a> 
+## Opening a local server using Node
+To test multiplayer on our web-browser, opening the index.html file will no longer work as that does not connect to you a server, but only allows for offline debugging. To do this we need to open a local server that the localhost (your computer) can only connect to do. Follow the steps below to open a server.
+
+1. Install Node.js
+2. Go to your terminal/git bash/powershell
+3. type in "cd archer-arena" (without parenthesis)
+4. type in "npm install"
+5. Wait for installation
+6. Once installation is done, type "node src/server/server.js"
+7. If it works you should see a "running server on port 4200" on your terminal
+8. Open up web browser and type "localhost:4200"
+9. The game should be running and on your server (the terminal) you will see logs.
+10. To close the server you can press CTRL+C or just close your terminal
+11. You can run the game on multiple web browsers to test the multiplayer
 ***
 
 <a name="testjasmine"></a> 
