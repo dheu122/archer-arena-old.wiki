@@ -6,7 +6,7 @@ The music was created using three stages. Experimentation, Design, and Electroni
 
 ![](https://i.imgur.com/vfOY9De.jpg)
 
-The way that I composed the main theme was purely by experimentation. Long hours sitting in front of my piano trying to think of a melody that would resonate with the players. I didn't want them to play the game, hear the song, and then forget it. The song needs to be memorable, catchy and must walk the fine line between exciting the player every time and driving them insane. The player should be singing the tune even when they are not playing. It took me a long time to come up with a melody that would fit the 4/4 time measure, but eventually I came up with it. It started in the key of A minor and took off into a cascading down step of an A minor chord, to a G major chord, to an F major chord and finally ending with a harmonic finish in the E major chord.
+The way that I composed the main theme was purely by experimentation. Long hours sitting in front of my piano trying to think of a melody that would resonate with the players. I didn't want them to play the game, hear the song, and then forget it. The song needs to be memorable, catchy and must walk the fine line between exciting the player every time and driving them insane. The player should be singing the tune even when they are not playing. It took me a while to come up with a melody that would fit the 4/4 time measure, but eventually I came up with it. It started in the key of A minor and took off into a cascading down step of an A minor chord, to a G major chord, to an F major chord and finally ending with a harmonic finish in the E major chord.
 
 ## Design
 
@@ -35,7 +35,7 @@ I have two acoustic guitars and they sound a little different from one another. 
 
 ![](https://i.imgur.com/jxRXN95.jpg)
 
-I thought about what it is like in the waiting room. You are just waiting to go into the room full of people having fun. You feel a bit sad and lonely. However you somewhat find this area relaxing. It is the calm before the storm. So I tried to find a good mix between calming as well as lonely or empty sadness. I think it came together well. It is a short tune and only utilizes the top three strings of the guitar. I felt that the deep sounding lower strings took away from the lonely sound.
+I thought about what it is like in the waiting room. You are just waiting to go into the room full of people having fun. You feel a bit sad and lonely. However, you find this area somewhat relaxing. It is the calm before the storm. So I tried to find a good mix between calming as well as lonely or empty sadness. I think it came together well. It is a short tune and only utilizes the top three strings of the guitar. I felt that the deep sounding lower strings took away from the lonely sound.
 
 ## Timing
 
