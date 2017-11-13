@@ -8,6 +8,8 @@ The way that I composed the main theme was purely by experimentation. Long hours
 
 ## Design
 
+![](https://i.imgur.com/P8vRBMT.png)
+
 The design is the hardest part of making music. Yeah sure you have a memorable tune, but is it in time? Does it lead into something more interesting? Where am I going to put this part of the melody? These are some of the questions you have to ask yourself when you are designing a track. The most important part is lining up the timing correctly. If the drums are off from the treble, the music will sound horrendous. Since I am using the MPC Essentials program to electronically create the drum noises as well as manipulate the piano sound into a square waveform, I needed to use it to plan the final track as well. However its greatest weakness is that it only allows one type of music per project. I cannot place my drums in the same project as my bass or as my main melody. So instead I have to develop each one independently and then merge them at the final step.
 
 ## Electronic Integration
