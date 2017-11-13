@@ -12,4 +12,6 @@ The design is the hardest part of making music. Yeah sure you have a memorable t
 
 ## Electronic Integration
 
+![](https://i.imgur.com/pREAP9j.png)
+
 After each track is developed and sounds good, I have to edit them. They need to be smoothed out and cleared of any noise, as well as unwanted parts that were left behind. This is a bit of necessary refinement. Then I finally export the raw audio files out of the MPC Essentials program into three separate tracks. One for Drums, one for Bass, and one for the Main Melody. I then open each of these three into another program called Audacity. I edit each one even more, being careful not to mess with the length of them because they are already synced correctly. Finally I merge the three stereo tracks into one project file and listen to them together for the first time. Then I listen twenty more times. Each time I hear it, I adjust the gain to either amplify one of the tracks or make them quieter so the other ones can shine through. Once I like what I hear, I export that final audio track and that is what makes it into the game. 
