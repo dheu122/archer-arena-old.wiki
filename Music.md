@@ -19,3 +19,26 @@ The design is the hardest part of making music. Yeah sure you have a memorable t
 ![](https://i.imgur.com/pREAP9j.png)
 
 After each track is developed and sounds good, I have to edit them. They need to be smoothed out and cleared of any noise, as well as unwanted parts that were left behind. This is a bit of necessary refinement. Then I finally export the raw audio files out of the MPC Essentials program into three separate tracks. One for Drums, one for Bass, and one for the Main Melody. I then open each of these three into another program called Audacity. I edit each one even more, being careful not to mess with the length of them because they are already synced correctly. Finally I merge the three stereo tracks into one project file and listen to them together for the first time. Then I listen twenty more times. Each time I hear it, I adjust the gain to either amplify one of the tracks or make them quieter so the other ones can shine through. Once I like what I hear, I export that final audio track and that is what makes it into the game. 
+
+
+# Title Screen Music
+
+For the title screen music I used a rain ambient sound preloaded onto my keyboard and I placed a little guitar tune that I came up with on top of it. I think they complement each other nicely. I also got a cool reverb effect by recording the guitar in the stairwell of my apartment complex rather than just recording it inside my room.
+
+## Guitar Choice
+
+![](https://i.imgur.com/agKxWFT.jpg)
+
+I have two acoustic guitars and they sound a little different from one another. The one on the right has more of a twang to it, while the one on the left is more smooth sounding. I decided to record the tune on the smooth guitar because I wanted it to mix with the relaxing ambient rain sound.
+
+## Theme
+
+![](https://i.imgur.com/jxRXN95.jpg)
+
+I thought about what it is like in the waiting room. You are just waiting to go into the room full of people having fun. You feel a bit sad and lonely. However you somewhat find this area relaxing. It is the calm before the storm. So I tried to find a good mix between calming as well as lonely or empty sadness. I think it came together well. It is a short tune and only utilizes the top three strings of the guitar. I felt that the deep sounding lower strings took away from the lonely sound.
+
+## Timing
+
+![](https://i.imgur.com/qe7AvRU.jpg)
+
+I had to play with the timing of the guitar tune, because the rain is looped on a 20 second interval. I actually had to cut some of the rain off because it had a tapered end and it sounded bad when it looped. So I trimmed it down to 15 seconds and then it divided the 105 second guitar track into 7 extensions of rain. At the end of the guitar track it loops back to the first extension of the rain and the guitar tune starts over.
