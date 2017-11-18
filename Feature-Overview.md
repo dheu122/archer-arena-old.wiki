@@ -18,8 +18,10 @@ The point system involves a bounty system. One kill is equal to one point. The p
 
 ### Level System
 
-The arena levels will be large randomized themed rooms. Character sprites will also vary based on each arena theme. These arenas will have various gameplay modifiers such as obstacles, powerups, movement (teleporters), etc. The camera will mainly be focused on the player but can be unlocked freely.
+The arena levels will be large randomized themed rooms. Character sprites will also vary based on each arena theme. These arenas will have various gameplay modifiers such as obstacles, powerups, movement (teleporters), etc. The camera will mainly be focused on the player but can be unlocked freely. *Will most likely not be in final version for CSCI 150
 
 ### UI System
 
 Players will first be presented with a login screen before they join where they can enter their name and join a room. Once ingame, the main UI will be a scoreboard and kill feed at certain corners of the screen. Once the player dies, there will be a death screen where the player can spectate the game, join another game, or leave back to login screen.
+
+![Ingame UI Mockup](https://imgur.com/a/ZnikQ)
