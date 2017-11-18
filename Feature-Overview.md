@@ -24,4 +24,4 @@ The arena levels will be large randomized themed rooms. Character sprites will a
 
 Players will first be presented with a login screen before they join where they can enter their name and join a room. Once ingame, the main UI will be a scoreboard and kill feed at certain corners of the screen. Once the player dies, there will be a death screen where the player can spectate the game, join another game, or leave back to login screen.
 
-![Ingame UI Mockup](https://imgur.com/a/ZnikQ)
+[Ingame UI Mockup](https://imgur.com/a/ZnikQ)
