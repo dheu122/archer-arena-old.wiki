@@ -10,6 +10,11 @@ Below is a figure that displays the overview of how this project should be struc
 ![UML Diagram](https://i.imgur.com/iluT1xo.png)
 
 ***
+### Client-Server Architecture
+
+![Architecture](https://i.imgur.com/ozEYoPw.png)
+
+***
 ### Design Overview
 ![Design Overview](https://i.imgur.com/yvhDutC.png)
 
