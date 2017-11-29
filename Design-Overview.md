@@ -4,6 +4,13 @@ This page will document design philosophies, decisions, abstracts, and figures t
 
 Below is a figure that displays the overview of how this project should be structured in order to remove any dependencies when working collaboratively.
 
+***
+### UML Diagram
+
+![UML Diagram](https://i.imgur.com/iluT1xo.png)
+
+***
+### Design Overview
 ![Design Overview](https://i.imgur.com/yvhDutC.png)
 
 Starting from top and going downwards, this document will give a summary of each component. Detailed descriptions will be available in other sections soon (TODO: create new wiki documentations for more detailed descriptions)
